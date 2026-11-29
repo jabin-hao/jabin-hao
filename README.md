@@ -1,43 +1,38 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&vCenter=true&random=true&width=435&lines=Hello%2C+I'm+Jabin+%F0%9F%91%8B;Stay+Hungry%2C+Stay+Humble;Code+is+Poetry)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=2500&color=3B82F6&center=true&vCenter=true&random=false&width=500&height=50&lines=Stay+Hungry%2C+Stay+Humble)](https://git.io/typing-svg)
 
 <!-- Visitors + Social -->
-<img src="https://komarev.com/ghpvc/?username=jabin-hao&label=Views&color=3B82F6&style=flat" alt="visitor count" />
-<a href="mailto:emotionalbug1@gmail.com"><img src="https://img.shields.io/badge/-emotionalbug1@gmail.com-EA4335?logo=gmail&logoColor=fff&style=flat"></a>
-<a href="https://x.com/CandiceHalsey1"><img src="https://img.shields.io/badge/-CandiceHalsey1-000000?logo=x&logoColor=fff&style=flat"></a>
-<a href="https://t.me/Emotionalbug"><img src="https://img.shields.io/badge/-Emotionalbug-26A5E4?logo=telegram&logoColor=fff&style=flat"></a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=jabin-hao&label=Views&color=3B82F6&style=flat-square" alt="visitor count" />
+  <a href="https://emotionalbug.top"><img src="https://img.shields.io/badge/-emotionalbug.top-6366F1?logo=rss&logoColor=fff&style=flat-square" alt="Blog" /></a>
+  <a href="mailto:emotionalbug1@gmail.com"><img src="https://img.shields.io/badge/-emotionalbug1@gmail.com-EA4335?logo=gmail&logoColor=fff&style=flat-square" alt="Email" /></a>
+  <a href="https://x.com/CandiceHalsey1"><img src="https://img.shields.io/badge/-CandiceHalsey1-000000?logo=x&logoColor=fff&style=flat-square" alt="X" /></a>
+  <a href="https://t.me/Emotionalbug"><img src="https://img.shields.io/badge/-Emotionalbug-26A5E4?logo=telegram&logoColor=fff&style=flat-square" alt="Telegram" /></a>
+</p>
 
+</div>
+
+---
+
+<div align="center">
+  <p>
+    <strong>Northeastern University</strong> &nbsp;·&nbsp; Computer Technology &nbsp;·&nbsp; M.S. Student
+  </p>
+  <p>
+    🎓 Graduate student exploring the depths of computer science<br />
+    🤖 Passionate about <strong>AI / ML</strong>, <strong>Computer Vision</strong> &amp; <strong>Full-Stack Development</strong><br />
+    📝 Writing &amp; sharing thoughts on <a href="https://emotionalbug.top"><strong>emotionalbug.top</strong></a>
+  </p>
 </div>
 
 ---
 
 <p align="center">
-  <b>Northeastern University · Computer Technology · M.S. Student</b>
+  <a href="https://github.com/jabin-hao"><img height="185" src="https://github-readme-stats.vercel.app/api?username=jabin-hao&show_icons=true&theme=radical&show=reviews" alt="jabin-hao's GitHub Stats" /></a>
+  &nbsp;
+  <a href="https://ghfind.com/u/jabin-hao?ref=badge"><img height="185" src="https://ghfind.com/api/card/mini/jabin-hao?theme=dark" alt="GitHub Roast 评分卡" /></a>
 </p>
-
-- 🎓 Graduate student exploring the depths of computer science
-- 🤖 Passionate about **AI/ML**, **Computer Vision** & **Full-Stack Development**
-- 📝 Writing & sharing thoughts on my blog:<br>&emsp;<a href="https://emotionalbug.top"><img src="https://img.shields.io/badge/-emotionalbug.top-181717?logo=githubpages&logoColor=fff&style=flat"></a>
-- 🧠 *Stay Hungry, Stay Humble*
-
----
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jabin-hao/jabin-hao/main/profile-summary-card-output/tokyonight/0-profile-details.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jabin-hao/jabin-hao/main/profile-summary-card-output/github/0-profile-details.svg">
-    <img src="https://raw.githubusercontent.com/jabin-hao/jabin-hao/main/profile-summary-card-output/github/0-profile-details.svg" width="100%">
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jabin-hao&theme=react-dark&bg_color=FF000000&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jabin-hao&theme=react&bg_color=FF000000&hide_border=true">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=jabin-hao&theme=react&bg_color=FF000000&hide_border=true" width="100%">
-  </picture>
-</div>
 
 ---
 
@@ -78,16 +73,10 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jabin-hao/jabin-hao/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jabin-hao/jabin-hao/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jabin-hao/jabin-hao/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jabin-hao/jabin-hao/output/breakout-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jabin-hao/jabin-hao/output/breakout-contribution-graph.svg" />
+    <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/jabin-hao/jabin-hao/output/breakout-contribution-graph.svg" width="100%" />
   </picture>
-</div>
-
----
-
-<div align="center">
-  <img src="https://repobeats.axiom.co/api/embed/700fb7f771beedabe5cc85326470d5d4b68b8e16.svg" alt="Repobeats analytics image" width="100%">
 </div>
 
 ---
