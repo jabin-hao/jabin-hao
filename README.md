@@ -29,7 +29,7 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/jabin-hao"><img height="185" src="https://github-readme-stats.vercel.app/api?username=jabin-hao&show_icons=true&theme=radical&show=reviews" alt="jabin-hao's GitHub Stats" /></a>
+  <a href="https://github.com/jabin-hao"><img height="185" src="https://raw.githubusercontent.com/jabin-hao/jabin-hao/main/github-stats/stats.svg" alt="jabin-hao's GitHub Stats" /></a>
   &nbsp;
   <a href="https://ghfind.com/u/jabin-hao?ref=badge"><img height="185" src="https://ghfind.com/api/card/mini/jabin-hao?theme=dark" alt="GitHub Roast 评分卡" /></a>
 </p>
